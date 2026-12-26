@@ -161,6 +161,12 @@
     }
     .btn-light-outline:hover { border-color: var(--dark-ink); background: rgba(255,255,255,0.06); }
 
+    .btn-whatsapp {
+      background: #1B7A4B;
+      color: #fff;
+    }
+    .btn-whatsapp:hover { background: #15633C; }
+
     .btn-sm { padding: 9px 16px; font-size: 0.85rem; }
 
     .menu-toggle {
@@ -744,6 +750,43 @@
       line-height: 1.5;
     }
 
+    .summary-whatsapp {
+      margin-top: 20px;
+      padding-top: 18px;
+      border-top: 1px solid var(--dark-line);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .summary-wa-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.84rem;
+      color: var(--dark-muted);
+    }
+
+    .summary-wa-meta a {
+      color: var(--dark-ink);
+      font-weight: 700;
+      letter-spacing: 0.01em;
+    }
+    .summary-wa-meta a:hover { color: #7EE0AA; }
+
+    .sticky-bar-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .hero-wa-link {
+      color: var(--ink);
+      font-weight: 700;
+    }
+    .hero-wa-link:hover { color: #1B7A4B; }
+
     .clear-selection {
       margin-top: 14px;
       background: transparent;
@@ -754,6 +797,7 @@
       cursor: pointer;
       padding: 4px 0;
       text-decoration: underline;
+      align-self: flex-start;
     }
 
     .order-form {
@@ -1042,7 +1086,7 @@
 
           <div class="hero-cta">
             <a class="btn btn-accent" href="#views" id="hero-views-btn">View Sponsor Rates</a>
-            <a class="btn btn-outline" href="#order" id="hero-order-btn">Build Your Order</a>
+            <a class="btn btn-whatsapp" href="https://wa.me/923008843727?text=Assalam-o-Alaikum%20Noman%20TikTok%20Agency%2C%20I%20want%20info%20about%20TikTok%20Sponsor%20Views%20and%20Followers." target="_blank" rel="noopener noreferrer" id="hero-wa-btn"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.05 2C6.52 2 2.02 6.5 2.02 12.03c0 1.77.46 3.5 1.34 5.02L2 22l5.09-1.34c1.47.8 3.13 1.23 4.96 1.23 5.53 0 10.03-4.5 10.03-10.03S17.58 2 12.05 2zm0 18.23c-1.56 0-3.09-.42-4.43-1.22l-.32-.19-3.02.79.81-2.94-.21-.33a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.69-8.23 8.23-8.23 4.54 0 8.23 3.69 8.23 8.23 0 4.54-3.69 8.23-8.23 8.23z"/></svg><span>WhatsApp Us</span></a>
           </div>
 
           <div class="hero-rules">
@@ -1069,7 +1113,7 @@
           </div>
           <figcaption class="hero-quick-strip">
             <span>All prices in PKR (Rs.)</span>
-            <span>No password required</span>
+            <a class="hero-wa-link" href="https://wa.me/923008843727" target="_blank" rel="noopener noreferrer">WhatsApp: +92 300 8843727</a>
           </figcaption>
         </figure>
       </div>
@@ -1424,6 +1468,15 @@
               Likes are generated naturally from Sponsor Views — exact count depends on your video
               content. Followers are always charged separately.
             </p>
+
+            <div class="summary-whatsapp">
+              <div class="summary-wa-meta">
+                <span>Direct WhatsApp</span>
+                <a href="https://wa.me/923008843727" target="_blank" rel="noopener noreferrer">+92 300 8843727</a>
+              </div>
+              <a class="btn btn-whatsapp" href="https://wa.me/923008843727?text=Assalam-o-Alaikum%20Noman%20TikTok%20Agency%2C%20I%20want%20to%20place%20an%20order." target="_blank" rel="noopener noreferrer" id="summary-wa-btn"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.05 2C6.52 2 2.02 6.5 2.02 12.03c0 1.77.46 3.5 1.34 5.02L2 22l5.09-1.34c1.47.8 3.13 1.23 4.96 1.23 5.53 0 10.03-4.5 10.03-10.03S17.58 2 12.05 2zm0 18.23c-1.56 0-3.09-.42-4.43-1.22l-.32-.19-3.02.79.81-2.94-.21-.33a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.69-8.23 8.23-8.23 4.54 0 8.23 3.69 8.23 8.23 0 4.54-3.69 8.23-8.23 8.23z"/></svg><span>Send Selected on WhatsApp</span></a>
+            </div>
+
             <button type="button" class="clear-selection" id="clear-selection-btn">Clear selected packages</button>
           </div>
 
@@ -1467,7 +1520,7 @@
               <textarea id="client-note" placeholder="Any specific instructions, target video notes, or questions..."></textarea>
             </div>
 
-            <button class="btn btn-accent" type="submit" id="generate-order-btn">Generate Order Message</button>
+            <button class="btn btn-whatsapp" type="submit" id="generate-order-btn"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.05 2C6.52 2 2.02 6.5 2.02 12.03c0 1.77.46 3.5 1.34 5.02L2 22l5.09-1.34c1.47.8 3.13 1.23 4.96 1.23 5.53 0 10.03-4.5 10.03-10.03S17.58 2 12.05 2zm0 18.23c-1.56 0-3.09-.42-4.43-1.22l-.32-.19-3.02.79.81-2.94-.21-.33a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.69-8.23 8.23-8.23 4.54 0 8.23 3.69 8.23 8.23 0 4.54-3.69 8.23-8.23 8.23z"/></svg><span>Send Order on WhatsApp</span></button>
 
             <div class="order-output" id="order-output" role="status" aria-live="polite"></div>
           </form>
@@ -1546,6 +1599,7 @@
         <a href="#followers">Sponsor Followers</a>
         <a href="#compare">Price List</a>
         <a href="#order">Order Now</a>
+        <a href="https://wa.me/923008843727" target="_blank" rel="noopener noreferrer">WhatsApp: +92 300 8843727</a>
       </div>
     </div>
   </footer>
@@ -1557,7 +1611,10 @@
         <span id="sticky-bar-label">0 packages selected</span>
         <strong id="sticky-bar-total">Rs. 0</strong>
       </div>
-      <a class="btn btn-accent btn-sm" href="#order" id="sticky-order-btn">Review Order</a>
+      <div class="sticky-bar-actions">
+        <a class="btn btn-whatsapp btn-sm" href="https://wa.me/923008843727" target="_blank" rel="noopener noreferrer" id="sticky-wa-btn">WhatsApp</a>
+        <a class="btn btn-accent btn-sm" href="#order" id="sticky-order-btn">Review Order</a>
+      </div>
     </div>
   </div>
 
@@ -1586,9 +1643,14 @@
     const summaryLikes = document.getElementById("summary-likes");
     const summaryFollowers = document.getElementById("summary-followers");
     const summaryTotal = document.getElementById("summary-total");
+    const WHATSAPP_NUMBER = "923008843727";
+    const buildWhatsAppUrl = (text) => `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
+
     const stickyBar = document.getElementById("sticky-bar");
     const stickyLabel = document.getElementById("sticky-bar-label");
     const stickyTotal = document.getElementById("sticky-bar-total");
+    const summaryWaBtn = document.getElementById("summary-wa-btn");
+    const stickyWaBtn = document.getElementById("sticky-wa-btn");
 
     function updateUI() {
       // Sync card states
@@ -1620,6 +1682,24 @@
       const parts = [];
       if (vPkg) parts.push(vPkg.label.replace("Sponsor ", ""));
       if (fPkg) parts.push(fPkg.label.replace("Sponsor ", ""));
+      // Dynamic pre-filled WhatsApp message from selected packages
+      if (vPkg || fPkg) {
+        const quickLines = [
+          "Assalam-o-Alaikum Noman TikTok Agency,",
+          "I want to order:",
+        ];
+        if (vPkg) quickLines.push(`• ${vPkg.label} — ${formatPKR(vPkg.price)} (Likes depend on video)`);
+        if (fPkg) quickLines.push(`• ${fPkg.label} — ${formatPKR(fPkg.price)} (Separate package)`);
+        quickLines.push(`Total: ${formatPKR(total)}`);
+        const waUrl = buildWhatsAppUrl(quickLines.join("\n"));
+        summaryWaBtn.href = waUrl;
+        stickyWaBtn.href = waUrl;
+      } else {
+        const defaultUrl = buildWhatsAppUrl("Assalam-o-Alaikum Noman TikTok Agency, I want info about TikTok Sponsor Views and Followers.");
+        summaryWaBtn.href = defaultUrl;
+        stickyWaBtn.href = defaultUrl;
+      }
+
       if (parts.length > 0) {
         stickyLabel.textContent = parts.join(" + ");
         stickyTotal.textContent = formatPKR(total);
@@ -1695,9 +1775,13 @@
       if (note) lines.push(`Note: ${note}`);
 
       const messageText = lines.join("\n");
+      const waUrl = buildWhatsAppUrl(messageText);
+
+      // Open WhatsApp with pre-filled order message
+      window.open(waUrl, "_blank", "noopener,noreferrer");
 
       const heading = document.createElement("strong");
-      heading.textContent = "Your order message is ready — copy and send it on WhatsApp or TikTok DM:";
+      heading.textContent = "WhatsApp opened with your order — or tap below to open/copy again:";
 
       const pre = document.createElement("pre");
       pre.textContent = messageText;
@@ -1705,10 +1789,17 @@
       const actions = document.createElement("div");
       actions.className = "order-actions";
 
+      const waLink = document.createElement("a");
+      waLink.href = waUrl;
+      waLink.target = "_blank";
+      waLink.rel = "noopener noreferrer";
+      waLink.className = "btn btn-whatsapp btn-sm";
+      waLink.textContent = "Open WhatsApp";
+
       const copyBtn = document.createElement("button");
       copyBtn.type = "button";
-      copyBtn.className = "btn btn-accent btn-sm";
-      copyBtn.textContent = "Copy Order Message";
+      copyBtn.className = "btn btn-outline btn-sm";
+      copyBtn.textContent = "Copy Message";
       copyBtn.addEventListener("click", async () => {
         try {
           await navigator.clipboard.writeText(messageText);
@@ -1726,6 +1817,7 @@
         orderOutput.classList.remove("is-visible");
       });
 
+      actions.appendChild(waLink);
       actions.appendChild(copyBtn);
       actions.appendChild(resetBtn);
       orderOutput.appendChild(heading);
