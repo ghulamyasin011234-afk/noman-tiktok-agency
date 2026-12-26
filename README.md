@@ -1,23 +1,30 @@
 # Noman TikTok Agency
 
-Official landing page for **Noman TikTok Agency** — short-form content strategy, creator/UGC production, TikTok Shop support, and paid Spark Ads.
+Official rate card and order page for **Noman TikTok Agency** — TikTok **Sponsor Views** and **Sponsor Followers** packages in PKR.
 
 ## Links
 
 - **Live website (client view-only):** https://ghulamyasin011234-afk.github.io/noman-tiktok-agency/
 - **Repository (owner edit link):** https://github.com/ghulamyasin011234-afk/noman-tiktok-agency
 
-## Structure
+## Rate Card (PKR)
 
-- `index.html` — Complete landing page (HTML, CSS, and interactive JavaScript)
-- `assets/hero-studio.jpg` — Hero studio photograph
-- `.nojekyll` — Disables Jekyll on GitHub Pages for direct static hosting
+### Sponsor Views *(Likes come organically from views — exact count depends on the video)*
+| Package | Price |
+| --- | --- |
+| 10K Sponsor Views | Rs. 1,500 |
+| 20K Sponsor Views | Rs. 2,700 |
+| 50K Sponsor Views | Rs. 5,000 |
+| 100K Sponsor Views | Rs. 9,500 |
 
-## How to Customize
+### Sponsor Followers *(Separate from views packages)*
+| Package | Price |
+| --- | --- |
+| 1K Sponsor Followers | Rs. 5,000 |
+| 2K Sponsor Followers | Rs. 9,000 |
+| 5K Sponsor Followers | Rs. 20,000 |
+| 10K Sponsor Followers | Rs. 35,000 |
 
-Open `index.html` on GitHub (click the pencil **Edit** icon) and update:
-- Brand details, email (`hello@nomantiktokagency.com`), WhatsApp number, and TikTok handle (`@nomantiktokagency`) in the **Contact** section and footer.
-- Service descriptions, package pricing/labels, and FAQ answers as needed.
-- Commit changes to `main` — GitHub Pages automatically updates the live link within a minute or two.
+## How to Edit
 
-> **Note:** On a free GitHub plan, the repository is public so GitHub Pages can host the live website. Only the repository owner (`ghulamyasin011234-afk`) can edit or push changes.
+Open `index.html` on GitHub, click the pencil **Edit** icon, update any prices or text, and commit to `main`. GitHub Pages updates the live website automatically within 1–2 minutes.
